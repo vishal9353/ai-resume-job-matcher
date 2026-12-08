@@ -1,0 +1,11 @@
+Junior DevOps Engineer
+
+We are looking for a Junior DevOps Engineer with 2+ years of experience in IT operations or support.
+
+Required skills: AWS, Linux, Git, Terraform, Docker, CI/CD, Python.
+Preferred: Kubernetes, monitoring tools.
+
+Responsibilities: maintain build pipelines, monitor production systems, resolve incidents,
+and automate routine operations.
+
+Qualification: Bachelor's degree in Computer Science or related field.

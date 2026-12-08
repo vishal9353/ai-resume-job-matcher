@@ -1,0 +1,18 @@
+Asha Rao (fictional sample candidate)
+Application Support Engineer
+
+Summary
+Support engineer moving into cloud and DevOps roles.
+
+Experience
+Application Support Engineer, Example Retail Tech
+Jun 2023 - Present
+- Monitored batch jobs and resolved production incidents using Jira.
+- Wrote SQL queries to validate data and troubleshoot backend issues.
+- Coordinated with developers to fix application defects.
+
+Skills
+AWS (EC2, S3, IAM), Linux, Git, Python, SQL
+
+Education
+B.E. Computer Science, Example University, 2019 - 2023
